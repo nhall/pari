@@ -10,6 +10,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 - Dependabot now opens `playwright` updates as their own PR, separate from the weekly minor/patch group. A Playwright bump needs the CI and release container images bumped with it, so a failing Playwright update no longer blocks every other dependency. Dev-only.
 - `npm run test:smoke:browser` now serves the packed tarball through `smoke-test/run.mjs --serve` instead of npm-installing it, so it no longer rewrites tracked files or needs `python3`. The unused `smoke-test/package.json` and its lockfile are gone. Dev-only.
 - Bumped Storybook to 10.6.9, Vitest to 5.1.2, `vite` to 8.4.0 and `@types/node`. Dev-only.
+- Bumped Storybook (`storybook` and all `@storybook/*` packages) to 11.0.3 together. Dev-only.
+- Dependabot now groups `storybook` and `@storybook/*` into one PR, majors included. They peer-depend on the same `storybook` version, so a major bump of one package on its own fails `npm ci`. Dev-only.
 
 ### Fixed
 

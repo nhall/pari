@@ -14,12 +14,20 @@ updates:
       playwright:
         patterns:
           - playwright
+      # Storybook packages peer-depend on the exact same storybook version, so a major bump of
+      # just one of them fails npm ci. Grouping covers majors too, which minor-and-patch does not.
+      storybook:
+        patterns:
+          - storybook
+          - "@storybook/*"
       minor-and-patch:
         update-types:
           - minor
           - patch
         exclude-patterns:
           - playwright
+          - storybook
+          - "@storybook/*"
 
   # GitHub Actions versions in workflow files.
   - package-ecosystem: github-actions

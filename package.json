@@ -92,10 +92,10 @@
 		"test:smoke:browser": "npm run build && node smoke-test/run.mjs --serve"
 	},
 	"devDependencies": {
-		"@storybook/addon-a11y": "^10.6.1",
-		"@storybook/addon-docs": "^10.6.1",
-		"@storybook/addon-vitest": "^10.6.1",
-		"@storybook/web-components-vite": "^10.6.1",
+		"@storybook/addon-a11y": "^11.0.3",
+		"@storybook/addon-docs": "^11.0.3",
+		"@storybook/addon-vitest": "^11.0.3",
+		"@storybook/web-components-vite": "^11.0.3",
 		"@types/node": "^26.0.0",
 		"@typescript/typescript6": "^6.0.2",
 		"@vitest/browser": "^5.0.3",
@@ -104,7 +104,7 @@
 		"lit": "^3.3.2",
 		"playwright": "1.65.2",
 		"remark-gfm": "^4.0.1",
-		"storybook": "^10.6.1",
+		"storybook": "^11.0.3",
 		"typescript": "^7.0.2",
 		"vite": "^8.0.2",
 		"vite-plugin-dts": "^5.0.2",
