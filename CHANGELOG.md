@@ -12,6 +12,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 - Bumped Storybook to 10.6.9, Vitest to 5.1.2, `vite` to 8.4.0 and `@types/node`. Dev-only.
 - Bumped Storybook (`storybook` and all `@storybook/*` packages) to 11.0.3 together. Dev-only.
 - Dependabot now groups `storybook` and `@storybook/*` into one PR, majors included. They peer-depend on the same `storybook` version, so a major bump of one package on its own fails `npm ci`. Dev-only.
+- Bumped `playwright` to 1.66.0, and the CI and release containers to `mcr.microsoft.com/playwright:v1.66.0-noble` with it. Dev-only: the published package is unaffected.
 
 ### Fixed
 
